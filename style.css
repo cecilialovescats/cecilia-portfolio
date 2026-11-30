@@ -248,3 +248,161 @@ a {
   margin-top: 12px;
 }
 
+
+@media (max-width: 650px) {
+
+  body {
+    background-attachment: scroll;
+  }
+
+  .site-shell {
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+    background-size: 100% auto;
+  }
+
+  /* HERO */
+  .hero {
+    height: 650px;
+  }
+
+  .intro {
+    position: absolute;
+    top: 55px;
+    left: 6%;
+    right: 6%;
+    text-align: center;
+  }
+
+  .intro h1 {
+    font-size: clamp(30px, 9vw, 45px);
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+  }
+
+  .device {
+    top: 230px;
+    left: 50%;
+    right: auto;
+    width: min(225px, 85vw);
+    transform: translateX(-50%);
+  }
+
+  .work-section {
+    height: auto;
+    min-height: 0;
+    padding: 25px 0 35px;
+  }
+
+  .work-section .gallery-heading {
+    position: static;
+    margin: 0 7% 25px;
+    font-size: 12px;
+  }
+
+  .work-section .slider-wrapper {
+    position: relative;
+    top: auto;
+    left: auto;
+  }
+
+  .work-section .section-note {
+    position: static;
+    width: 85%;
+    margin: 25px auto 0;
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .photo-section {
+    height: auto;
+    min-height: 0;
+    padding: 25px 0 35px;
+  }
+
+  .drawing-section {
+    min-height: 0;
+    padding: 20px 0 35px;
+  }
+
+  .photo-section .gallery-heading,
+  .drawing-section .gallery-heading {
+    margin: 0 7% 20px;
+    font-size: 16px;
+  }
+
+  .photo-section .slider-wrapper,
+  .drawing-section .slider-wrapper {
+    width: 93%;
+    margin-left: 7%;
+  }
+
+  .photo-section .photo-card,
+  .drawing-section .photo-card {
+    flex: 0 0 125px;
+    height: 125px;
+  }
+
+  .slider {
+    gap: 14px;
+    padding: 0 0 12px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .photo-card {
+    flex: 0 0 150px;
+    height: 150px;
+  }
+
+  .photo-name {
+    opacity: 1;
+    font-size: 10px;
+  }
+
+
+  .device-projects {
+    gap: 5px;
+  }
+
+  .device-project {
+    min-height: 90px;
+  }
+
+
+  .slide-btn {
+    width: 36px;
+    height: 36px;
+    opacity: 1;
+  }
+
+  .footer {
+    padding: 25px 15px 35px;
+    font-size: 10px;
+    line-height: 1.8;
+  }
+}
+
+@media (max-width: 380px) {
+
+  .intro h1 {
+    font-size: 30px;
+  }
+
+  .device {
+    width: 210px;
+  }
+
+  .photo-card {
+    flex-basis: 130px;
+    height: 130px;
+  }
+
+  .photo-section .photo-card,
+  .drawing-section .photo-card {
+    flex-basis: 110px;
+    height: 110px;
+  }
+}
+
